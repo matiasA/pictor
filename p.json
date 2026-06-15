@@ -1,0 +1,24 @@
+{
+  "name": "demo",
+  "width": 400,
+  "height": 400,
+  "script": [
+    {
+      "content": null,
+      "effects": [],
+      "fill": {
+        "a": 255,
+        "b": 235,
+        "g": 206,
+        "r": 135
+      },
+      "height": null,
+      "index": null,
+      "kind": "raster",
+      "name": "sky",
+      "op": "add_layer",
+      "width": null
+    }
+  ],
+  "redo": []
+}

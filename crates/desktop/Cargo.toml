@@ -1,0 +1,26 @@
+[package]
+name = "agent-editor-desktop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "imgedit-desktop"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+agent-editor-core.workspace = true
+agent-editor-api.workspace = true
+tokio.workspace = true
+axum.workspace = true
+tauri = { version = "2", features = [] }
+
+# NOT used directly. Pinned to force version unification: brotli 8.0.3 (pulled by
+# Tauri) depends on alloc-no-stdlib 2.x directly, but alloc-stdlib 0.2.3 jumped to
+# alloc-no-stdlib 3.x — the two versions coexist and brotli fails to compile
+# ("StandardAlloc: Allocator<u8> is not satisfied"). Pinning alloc-stdlib to 0.2.2
+# keeps the whole graph on alloc-no-stdlib 2.x. Remove once brotli/alloc-stdlib fix it.
+alloc-stdlib = "=0.2.2"

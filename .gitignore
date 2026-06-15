@@ -1,0 +1,20 @@
+# Rust build output
+/target
+**/target
+
+# Tauri generated schemas
+crates/desktop/gen/schemas
+
+# Local Claude Code settings (machine-specific)
+.claude/settings.local.json
+
+# Agent / runtime scratch output
+preview.png
+*.preview.png
+p.json.assets/
+
+# Editors / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/

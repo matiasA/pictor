@@ -1,0 +1,27 @@
+[package]
+name = "agent-editor-cloud"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "agent_editor_cloud"
+path = "src/lib.rs"
+
+[[bin]]
+name = "imgedit-cloud"
+path = "src/main.rs"
+
+[dependencies]
+agent-editor-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+axum.workspace = true
+tower-http.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

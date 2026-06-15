@@ -1,0 +1,16 @@
+[package]
+name = "agent-editor-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "imgedit"
+path = "src/main.rs"
+
+[dependencies]
+agent-editor-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+clap.workspace = true
